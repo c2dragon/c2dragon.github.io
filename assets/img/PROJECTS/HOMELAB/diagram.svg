@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="600" fill="#ffffff"/>
+  <!-- router -->
+  <rect x="400" y="30" width="200" height="60" rx="8" fill="#e8f1fa" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="500" y="57" text-anchor="middle" font-size="18" font-weight="600" fill="#1a365d">Router / Firewall</text>
+  <text x="500" y="78" text-anchor="middle" font-size="13" fill="#4a5568">routes between segments</text>
+  <!-- links -->
+  <line x1="450" y1="90" x2="170" y2="160" stroke="#718096" stroke-width="2"/>
+  <line x1="550" y1="90" x2="640" y2="160" stroke="#718096" stroke-width="2"/>
+  <!-- home segments -->
+  <rect x="40" y="160" width="260" height="110" rx="8" fill="#f7fafc" stroke="#a0aec0" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="170" y="205" text-anchor="middle" font-size="18" font-weight="600" fill="#4a5568">Home segments</text>
+  <text x="170" y="232" text-anchor="middle" font-size="14" fill="#718096">everyday devices,</text>
+  <text x="170" y="252" text-anchor="middle" font-size="14" fill="#718096">kept apart from the lab</text>
+  <!-- lab segment -->
+  <rect x="340" y="160" width="620" height="410" rx="10" fill="#f0fff4" stroke="#2f855a" stroke-width="2"/>
+  <text x="650" y="192" text-anchor="middle" font-size="20" font-weight="700" fill="#22543d">Lab segment</text>
+  <text x="650" y="214" text-anchor="middle" font-size="13" fill="#4a5568">domain: corp.internal</text>
+  <!-- pve01 -->
+  <rect x="365" y="235" width="290" height="315" rx="8" fill="#ffffff" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="510" y="263" text-anchor="middle" font-size="17" font-weight="600" fill="#1a365d">pve01 (Proxmox)</text>
+  <g font-size="15" fill="#1a202c">
+    <rect x="390" y="285" width="240" height="65" rx="6" fill="#ebf4ff" stroke="#2b6cb0"/>
+    <text x="510" y="312" text-anchor="middle" font-weight="600">DC-01</text>
+    <text x="510" y="334" text-anchor="middle" font-size="13" fill="#4a5568">Windows Server 2025, AD DS, DNS</text>
+    <rect x="390" y="365" width="240" height="65" rx="6" fill="#fffaf0" stroke="#c05621"/>
+    <text x="510" y="392" text-anchor="middle" font-weight="600">CLIENT-01</text>
+    <text x="510" y="414" text-anchor="middle" font-size="13" fill="#4a5568">Windows 11 Pro</text>
+    <rect x="390" y="445" width="240" height="65" rx="6" fill="#fffaf0" stroke="#c05621"/>
+    <text x="510" y="472" text-anchor="middle" font-weight="600">CLIENT-02</text>
+    <text x="510" y="494" text-anchor="middle" font-size="13" fill="#4a5568">Windows 11 Pro</text>
+  </g>
+  <!-- pve02 planned -->
+  <rect x="680" y="235" width="255" height="150" rx="8" fill="#ffffff" stroke="#a0aec0" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="807" y="263" text-anchor="middle" font-size="17" font-weight="600" fill="#4a5568">pve02 (later)</text>
+  <rect x="700" y="285" width="215" height="65" rx="6" fill="#f7fafc" stroke="#a0aec0" stroke-dasharray="5 3"/>
+  <text x="807" y="312" text-anchor="middle" font-size="15" font-weight="600" fill="#4a5568">DC-02</text>
+  <text x="807" y="334" text-anchor="middle" font-size="13" fill="#718096">second domain controller</text>
+  <!-- legend -->
+  <g font-size="13" fill="#4a5568">
+    <line x1="690" y1="430" x2="730" y2="430" stroke="#2b6cb0" stroke-width="2"/>
+    <text x="740" y="435">running or next up</text>
+    <line x1="690" y1="460" x2="730" y2="460" stroke="#a0aec0" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="740" y="465">planned</text>
+  </g>
+</svg>
