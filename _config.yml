@@ -9,16 +9,18 @@ theme: jekyll-theme-chirpy
 lang: en
 
 # Change to your timezone › https://kevinnovak.github.io/Time-Zone-Picker
-timezone:
+timezone: America/Chicago
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
 title: Christian's Blog # the main title
 
-tagline: Writeups + Projects # it will display as the sub-title
+tagline: Tech, data center and home lab notes # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
+  Home lab build logs, Active Directory projects and Hack The Box writeups
+  by Christian, a data center technician.
 
 # Fill in the protocol & hostname for your site.
 # e.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -32,11 +34,12 @@ social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: Christian
-  email: example@domain.com # change to your email address
+  email: # left blank on purpose
   links:
     # The first element serves as the copyright owner's link
     # https://twitter.com/username # change to your twitter homepage
-    - https://github.com/username # change to your github homepage
+    - https://github.com/c2dragon
+    - https://linkedin.com/in/christian-j-cho
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
