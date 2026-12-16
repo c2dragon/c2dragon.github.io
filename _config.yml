@@ -16,10 +16,10 @@ timezone: America/Chicago
 
 title: Christian's Blog # the main title
 
-tagline: Tech, data center and home lab notes # it will display as the sub-title
+tagline: Tech, data center, and home lab notes # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
-  Home lab build logs, Active Directory projects and Hack The Box writeups
+  Home lab build logs, Active Directory projects, and Hack The Box writeups
   by Christian, a data center technician.
 
 # Fill in the protocol & hostname for your site.
